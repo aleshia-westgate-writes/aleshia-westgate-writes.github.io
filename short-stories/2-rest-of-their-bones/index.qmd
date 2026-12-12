@@ -1,10 +1,17 @@
 ---
 author: "Aleshia Westgate"
 title: "Rest of Their Bones"
-subtitle: "When the lecturer wants a particular body to dissect… you’re going to need a crowbar."
-date: 2026-10-15
+description: Free to read until January 2027
+subtitle: |
+    When the lecturer wants a particular body to dissect… Francesca is going to need a crowbar. \
+    \
+    Francesca earns her place at the College of Medicine by doing the jobs no one else wants to do. When her lecturer and mentor puts in a special request, she teams up with her best friend and fellow outsider, Niccolo, to go and find the very corpse. \
+    \
+    Of course, they weren't expecting the corpse to hold a terrible secret. \
+    \
+    They wanted a body - they certainly got one.
 image: rest-of-their-bones.png
-description: Free to read now
+
 ---
 
 ::: {.column-margin}

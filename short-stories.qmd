@@ -1,10 +1,10 @@
 ---
-title: Short stories
+title: The Anatomical Theatre Series
 listing: 
   type: default
   contents: short-stories
   template: short-stories.ejs
-  sort: "date desc"
+  sort: false
   categories: false
 ---
 

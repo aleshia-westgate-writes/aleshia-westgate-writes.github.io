@@ -1,0 +1,33 @@
+---
+author: "Aleshia Westgate"
+title: "In the Company of These Corpses"
+description: |
+ SD Harvey Short Crime Story Award 2026 runner up \
+ COMING TO KINDLE JANUARY 2027
+subtitle: |
+  It’s 1617. There are seven bodies to be prepared for the dissection demonstration tomorrow - but weren’t there only meant to be six? \
+  \
+  Francesca is a medical student at the famed University of Bologna, earning her study by preparing bodies and making wax anatomical models of body parts. \ 
+  \
+  In the stone basement under the Anatomical Theatre, she measures and cleans the bodies by flickering candlelight. \
+  \
+  When she pulls back the cloth on the additional corpse, she gets a nasty shock, followed by an even nastier visitor. Armed only with a candelabra and a scalpel, she must fight to survive the night.
+image: in-the-company-of-these-corpses.png
+---
+
+::: {.column-margin}
+<center>
+<img src="in-the-company-of-these-corpses.png" alt="Cover" class="thumbnail-sidebar">
+</center>
+:::
+
+_SD Harvey Short Crime Story Award 2026 runner up<br>
+COMING TO KINDLE JANUARY 2027_
+
+It’s 1617. There are seven bodies to be prepared for the dissection demonstration tomorrow - but weren’t there only meant to be six?
+
+Francesca is a medical student at the famed University of Bologna, earning her study by preparing bodies and making wax anatomical models of body parts.
+
+In the stone basement under the Anatomical Theatre, she measures and cleans the bodies by flickering candlelight.
+
+When she pulls back the cloth on the additional corpse, she gets a nasty shock, followed by an even nastier visitor. Armed only with a candelabra and a scalpel, she must fight to survive the night.

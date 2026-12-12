@@ -10,16 +10,37 @@ about:
 
 ---
 
-Gothic historical mystery&nbsp;&nbsp;<span class="old"></span>&nbsp;&nbsp;dark comedy&nbsp;&nbsp;<span class="old"></span>&nbsp;&nbsp;1650s Italy
+<span class="old">
+historical mystery&nbsp;&nbsp;&nbsp;&nbsp;gothic claustrophobia&nbsp;&nbsp;&nbsp;&nbsp; dark comedy</span>
+
+Seasoned researcher and writer based in Australia with a particular interest in gory medical history and women who operate outside of the boundaries of their time. My academic research focused on ancient female healing networks and the nebulous world of women working together to protect themselves.
+
+SD Harvey Short Crime Story Award 2026 runner up
 
 <br>
-<br>
-<p class="old">SISTER KNIVES</p>
 
-<span class="old">The dead bodies are piling up…<br>
-Time for Sister Francesca to dust off her scalpels.</span>
-<br>
-<br>
+::: {.center-div}
 
-<span>A gothic historical mystery with a dark comedy twist.<br>
-Currently seeking representation for this novel.</span>
+<table class="table table-borderless-center">
+  <tbody>
+    <tr>
+      <td>
+        <a href="sister_knives.html">
+          <img src="images/sister_knives_cover.png" style="width: 15em;">
+        </a>
+      </td>
+      <td>
+        <a href="short-stories.html">
+          <img src="images/anatomical_theatre_series_cover.png" style="width: 15em;">
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>My debut novel SISTER KNIVES</td>
+      <td>Short story series coming 2027</td>
+    </tr>
+  </tbody>
+</table>
+
+:::
+
